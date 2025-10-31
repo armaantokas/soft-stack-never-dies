@@ -1,0 +1,752 @@
+{
+  "result": [
+    {
+      "mediapackage": {
+        "duration": 4160.0,
+        "id": "0001",
+        "start": "2024-05-07T16:24:00Z",
+        "title": "I 🖤 Opencast (0001)",
+        "series": "e12d5290-0825-4868-a8e6-1d75d4af9d41",
+        "seriestitle": "I 🖤 Opencast",
+        "creators": {
+          "creator": "Atticizing"
+        },
+        "media": {
+          "track": {
+            "id": "cd5646fb-887d-41ae-b338-3874f5f07633",
+            "type": "presenter/preview",
+            "ref": "track:5b64d097-91f4-49c5-9526-0d344dc0ccd5",
+            "mimetype": "video/mp4",
+            "tags": {
+              "tag": [
+                "atom",
+                "default",
+                "engage-download",
+                "engage-streaming",
+                "rss"
+              ]
+            },
+            "url": "http://localhost:8080/static/mh_default_org/engage-player/0001/eabe2582-29a0-47ad-a698-d3ab7ac2adb7/goat.mp4",
+            "size": 4955801.0,
+            "checksum": {
+              "type": "md5",
+              "$": "02780f257e9397883517ebed78a2df98"
+            },
+            "duration": 4160.0,
+            "audio": {
+              "id": "audio-1",
+              "device": "",
+              "encoder": {
+                "type": "AAC (Advanced Audio Coding)"
+              },
+              "framecount": 196.0,
+              "channels": 2.0,
+              "samplingrate": 48000.0,
+              "bitrate": 126382.0
+            },
+            "video": {
+              "id": "video-1",
+              "device": "",
+              "encoder": {
+                "type": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10"
+              },
+              "framecount": 208.0,
+              "bitrate": 9390780.0,
+              "framerate": 50.0,
+              "resolution": "1920x1080"
+            },
+            "live": false,
+            "master": false
+          }
+        },
+        "metadata": {
+          "catalog": {
+            "id": "d0c0a5ee-05e2-4c34-8a36-2cf71f5e6cc9",
+            "type": "dublincore/episode",
+            "mimetype": "text/xml",
+            "tags": "",
+            "url": "http://localhost:8080/static/mh_default_org/engage-player/0001/e5468eb2-2c7f-42c4-ac17-dbd74f175f80/dublincore.xml"
+          }
+        },
+        "attachments": {
+          "attachment": [
+            {
+              "id": "03b41abc-93f1-46b4-8f1f-e5ef16114805",
+              "type": "presenter/search+preview",
+              "ref": "track:5b64d097-91f4-49c5-9526-0d344dc0ccd5",
+              "mimetype": "image/jpeg",
+              "tags": {
+                "tag": "engage-download"
+              },
+              "url": "http://localhost:8080/static/mh_default_org/engage-player/0001/c5bc4f20-83d4-41fb-bf49-819feba51db5/goat_1.000s-search.jpg",
+              "size": 4137.0
+            },
+            {
+              "id": "514afa25-568e-4a8c-a88e-4b0cfc5e4145",
+              "type": "security/xacml+episode",
+              "mimetype": "text/xml",
+              "tags": "",
+              "url": "http://localhost:8080/static/mh_default_org/engage-player/0001/ad2ea08f-7bdf-4afa-aed9-14cd6fff9f64/episode-security.xml"
+            },
+            {
+              "id": "80b3badf-9a68-4dc2-9104-4be870e21049",
+              "type": "presenter/player+preview",
+              "ref": "track:5b64d097-91f4-49c5-9526-0d344dc0ccd5",
+              "mimetype": "image/jpeg",
+              "tags": {
+                "tag": "engage-download"
+              },
+              "url": "http://localhost:8080/static/mh_default_org/engage-player/0001/a93b3075-1ebb-4acb-b2b5-48dbb6b964d8/goat_1.000s-player.jpg",
+              "size": 49701.0
+            },
+            {
+              "id": "security-policy-series",
+              "type": "security/xacml+series",
+              "mimetype": "text/xml",
+              "tags": "",
+              "url": "http://localhost:8080/static/mh_default_org/engage-player/0001/security-policy-series/xacml.xml"
+            }
+          ]
+        },
+        "publications": ""
+      },
+      "org": "mh_default_org",
+      "modified": "2024-05-07T17:34:11.200Z",
+      "acl": [
+        {
+          "action": "read",
+          "allow": true,
+          "role": "ROLE_USER"
+        },
+        {
+          "action": "dance",
+          "allow": true,
+          "role": "ROLE_USER"
+        }
+      ],
+      "type": "Episode",
+      "dc": {
+        "extent": [
+          "PT4.160S"
+        ],
+        "identifier": [
+          "0001"
+        ],
+        "creator": [
+          "Atticizing"
+        ],
+        "created": [
+          "2024-05-07T16:24Z"
+        ],
+        "isPartOf": [
+          "e12d5290-0825-4868-a8e6-1d75d4af9d41"
+        ],
+        "title": [
+          "I 🖤 Opencast (0001)"
+        ],
+        "temporal": [
+          "start=2024-05-07T16:24:00Z; end=2024-05-07T16:24:04Z; scheme=W3C-DTF;"
+        ]
+      }
+    },
+    {
+      "mediapackage": {
+        "duration": 4160.0,
+        "id": "0002",
+        "start": "2024-05-07T16:24:00Z",
+        "title": "I 🖤 Opencast (0002)",
+        "series": "e12d5290-0825-4868-a8e6-1d75d4af9d41",
+        "seriestitle": "I 🖤 Opencast",
+        "creators": {
+          "creator": "bighting"
+        },
+        "media": {
+          "track": {
+            "id": "ede7b462-cf56-46b9-b023-441b968fbb4c",
+            "type": "presenter/preview",
+            "ref": "track:9aa31e94-a698-4f31-b8ea-bb0a0db36a59",
+            "mimetype": "video/mp4",
+            "tags": {
+              "tag": [
+                "atom",
+                "default",
+                "engage-download",
+                "engage-streaming",
+                "rss"
+              ]
+            },
+            "url": "http://localhost:8080/static/mh_default_org/engage-player/0002/be2e937d-4d4e-4851-841f-53700a241798/goat.mp4",
+            "size": 4955801.0,
+            "checksum": {
+              "type": "md5",
+              "$": "02780f257e9397883517ebed78a2df98"
+            },
+            "duration": 4160.0,
+            "audio": {
+              "id": "audio-1",
+              "device": "",
+              "encoder": {
+                "type": "AAC (Advanced Audio Coding)"
+              },
+              "framecount": 196.0,
+              "channels": 2.0,
+              "samplingrate": 48000.0,
+              "bitrate": 126382.0
+            },
+            "video": {
+              "id": "video-1",
+              "device": "",
+              "encoder": {
+                "type": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10"
+              },
+              "framecount": 208.0,
+              "bitrate": 9390780.0,
+              "framerate": 50.0,
+              "resolution": "1920x1080"
+            },
+            "live": false,
+            "master": false
+          }
+        },
+        "metadata": {
+          "catalog": {
+            "id": "aabeda50-ac81-4705-8945-ca008c19dc55",
+            "type": "dublincore/episode",
+            "mimetype": "text/xml",
+            "tags": "",
+            "url": "http://localhost:8080/static/mh_default_org/engage-player/0002/9c96f4c8-0f1a-4a95-8b34-5a6a78135ad8/dublincore.xml"
+          }
+        },
+        "attachments": {
+          "attachment": [
+            {
+              "id": "2b223893-48f7-4455-b09d-128b43a0926d",
+              "type": "presenter/player+preview",
+              "ref": "track:9aa31e94-a698-4f31-b8ea-bb0a0db36a59",
+              "mimetype": "image/jpeg",
+              "tags": {
+                "tag": "engage-download"
+              },
+              "url": "http://localhost:8080/static/mh_default_org/engage-player/0002/05bc1713-5198-4504-9ba9-f6d969f2015b/goat_1.000s-player.jpg",
+              "size": 49701.0
+            },
+            {
+              "id": "056ca79e-ecba-4001-94c3-3f39d08aa102",
+              "type": "security/xacml+episode",
+              "mimetype": "text/xml",
+              "tags": "",
+              "url": "http://localhost:8080/static/mh_default_org/engage-player/0002/0505ea5a-8596-47da-94ab-5b952c666595/episode-security.xml"
+            },
+            {
+              "id": "2f5a72c3-0f56-4988-b723-7a4b71cd5f21",
+              "type": "presenter/search+preview",
+              "ref": "track:9aa31e94-a698-4f31-b8ea-bb0a0db36a59",
+              "mimetype": "image/jpeg",
+              "tags": {
+                "tag": "engage-download"
+              },
+              "url": "http://localhost:8080/static/mh_default_org/engage-player/0002/05153e15-5f3b-4bcc-b317-7597ab10a54f/goat_1.000s-search.jpg",
+              "size": 4137.0
+            },
+            {
+              "id": "security-policy-series",
+              "type": "security/xacml+series",
+              "mimetype": "text/xml",
+              "tags": "",
+              "url": "http://localhost:8080/static/mh_default_org/engage-player/0002/security-policy-series/xacml.xml"
+            }
+          ]
+        },
+        "publications": ""
+      },
+      "org": "mh_default_org",
+      "modified": "2024-05-07T17:34:11.248Z",
+      "acl": [
+        {
+          "action": "read",
+          "allow": true,
+          "role": "ROLE_USER"
+        },
+        {
+          "action": "dance",
+          "allow": true,
+          "role": "ROLE_USER"
+        }
+      ],
+      "type": "Episode",
+      "dc": {
+        "extent": [
+          "PT4.160S"
+        ],
+        "identifier": [
+          "0002"
+        ],
+        "creator": [
+          "bighting"
+        ],
+        "created": [
+          "2024-05-07T16:24Z"
+        ],
+        "isPartOf": [
+          "e12d5290-0825-4868-a8e6-1d75d4af9d41"
+        ],
+        "title": [
+          "I 🖤 Opencast (0002)"
+        ],
+        "temporal": [
+          "start=2024-05-07T16:24:00Z; end=2024-05-07T16:24:04Z; scheme=W3C-DTF;"
+        ]
+      }
+    },
+    {
+      "mediapackage": {
+        "duration": 4160.0,
+        "id": "0003",
+        "start": "2024-05-07T16:24:00Z",
+        "title": "I 🖤 Opencast (0003)",
+        "series": "e12d5290-0825-4868-a8e6-1d75d4af9d41",
+        "seriestitle": "I 🖤 Opencast",
+        "creators": {
+          "creator": "tuckered"
+        },
+        "media": {
+          "track": {
+            "id": "a4ac1e0f-30fd-4bce-bc35-bd6a59bf9f86",
+            "type": "presenter/preview",
+            "ref": "track:e1692314-675f-46e7-a911-424984d79a98",
+            "mimetype": "video/mp4",
+            "tags": {
+              "tag": [
+                "atom",
+                "default",
+                "engage-download",
+                "engage-streaming",
+                "rss"
+              ]
+            },
+            "url": "http://localhost:8080/static/mh_default_org/engage-player/0003/f6e841e7-d50f-4682-92b8-d69f4e83389f/goat.mp4",
+            "size": 4955801.0,
+            "checksum": {
+              "type": "md5",
+              "$": "02780f257e9397883517ebed78a2df98"
+            },
+            "duration": 4160.0,
+            "audio": {
+              "id": "audio-1",
+              "device": "",
+              "encoder": {
+                "type": "AAC (Advanced Audio Coding)"
+              },
+              "framecount": 196.0,
+              "channels": 2.0,
+              "samplingrate": 48000.0,
+              "bitrate": 126382.0
+            },
+            "video": {
+              "id": "video-1",
+              "device": "",
+              "encoder": {
+                "type": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10"
+              },
+              "framecount": 208.0,
+              "bitrate": 9390780.0,
+              "framerate": 50.0,
+              "resolution": "1920x1080"
+            },
+            "live": false,
+            "master": false
+          }
+        },
+        "metadata": {
+          "catalog": {
+            "id": "ae40a3fd-f1b9-4a3f-a199-0c07b82e7604",
+            "type": "dublincore/episode",
+            "mimetype": "text/xml",
+            "tags": "",
+            "url": "http://localhost:8080/static/mh_default_org/engage-player/0003/354bb1b0-785a-4276-9cb2-b61cbad13bbb/dublincore.xml"
+          }
+        },
+        "attachments": {
+          "attachment": [
+            {
+              "id": "6a4e9eee-3612-4c4a-bbae-7f9dd2d5e65d",
+              "type": "security/xacml+episode",
+              "mimetype": "text/xml",
+              "tags": "",
+              "url": "http://localhost:8080/static/mh_default_org/engage-player/0003/124dac96-6316-4ee3-a0d9-8d35fd962730/episode-security.xml"
+            },
+            {
+              "id": "a66cc270-2179-4f51-a6cb-1b0d790cf457",
+              "type": "presenter/search+preview",
+              "ref": "track:e1692314-675f-46e7-a911-424984d79a98",
+              "mimetype": "image/jpeg",
+              "tags": {
+                "tag": "engage-download"
+              },
+              "url": "http://localhost:8080/static/mh_default_org/engage-player/0003/df54ff3c-1407-4ad4-94c2-446e4b248a32/goat_1.000s-search.jpg",
+              "size": 4137.0
+            },
+            {
+              "id": "bd7fc2ea-fa71-4db3-9f4c-966f5cefefe7",
+              "type": "presenter/player+preview",
+              "ref": "track:e1692314-675f-46e7-a911-424984d79a98",
+              "mimetype": "image/jpeg",
+              "tags": {
+                "tag": "engage-download"
+              },
+              "url": "http://localhost:8080/static/mh_default_org/engage-player/0003/52bfb9d0-6d85-4862-8758-1a599c15b05d/goat_1.000s-player.jpg",
+              "size": 49701.0
+            },
+            {
+              "id": "security-policy-series",
+              "type": "security/xacml+series",
+              "mimetype": "text/xml",
+              "tags": "",
+              "url": "http://localhost:8080/static/mh_default_org/engage-player/0003/security-policy-series/xacml.xml"
+            }
+          ]
+        },
+        "publications": ""
+      },
+      "org": "mh_default_org",
+      "modified": "2024-05-07T17:34:11.287Z",
+      "acl": [
+        {
+          "action": "read",
+          "allow": true,
+          "role": "ROLE_USER"
+        },
+        {
+          "action": "dance",
+          "allow": true,
+          "role": "ROLE_USER"
+        }
+      ],
+      "type": "Episode",
+      "dc": {
+        "extent": [
+          "PT4.160S"
+        ],
+        "identifier": [
+          "0003"
+        ],
+        "creator": [
+          "tuckered"
+        ],
+        "created": [
+          "2024-05-07T16:24Z"
+        ],
+        "isPartOf": [
+          "e12d5290-0825-4868-a8e6-1d75d4af9d41"
+        ],
+        "title": [
+          "I 🖤 Opencast (0003)"
+        ],
+        "temporal": [
+          "start=2024-05-07T16:24:00Z; end=2024-05-07T16:24:04Z; scheme=W3C-DTF;"
+        ]
+      }
+    },
+    {
+      "mediapackage": {
+        "duration": 4160.0,
+        "id": "0004",
+        "start": "2024-05-07T16:24:00Z",
+        "title": "I 🖤 Opencast (0004)",
+        "series": "e12d5290-0825-4868-a8e6-1d75d4af9d41",
+        "seriestitle": "I 🖤 Opencast",
+        "creators": {
+          "creator": "nonfreemen"
+        },
+        "media": {
+          "track": {
+            "id": "737fce17-5b20-427d-9b6e-90999f1fa5a0",
+            "type": "presenter/preview",
+            "ref": "track:e5b4fd95-b382-4ba6-a768-2a78611c6fec",
+            "mimetype": "video/mp4",
+            "tags": {
+              "tag": [
+                "atom",
+                "default",
+                "engage-download",
+                "engage-streaming",
+                "rss"
+              ]
+            },
+            "url": "http://localhost:8080/static/mh_default_org/engage-player/0004/3b209be4-985e-4640-9a6f-a0239a3fa18e/goat.mp4",
+            "size": 4955801.0,
+            "checksum": {
+              "type": "md5",
+              "$": "02780f257e9397883517ebed78a2df98"
+            },
+            "duration": 4160.0,
+            "audio": {
+              "id": "audio-1",
+              "device": "",
+              "encoder": {
+                "type": "AAC (Advanced Audio Coding)"
+              },
+              "framecount": 196.0,
+              "channels": 2.0,
+              "samplingrate": 48000.0,
+              "bitrate": 126382.0
+            },
+            "video": {
+              "id": "video-1",
+              "device": "",
+              "encoder": {
+                "type": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10"
+              },
+              "framecount": 208.0,
+              "bitrate": 9390780.0,
+              "framerate": 50.0,
+              "resolution": "1920x1080"
+            },
+            "live": false,
+            "master": false
+          }
+        },
+        "metadata": {
+          "catalog": {
+            "id": "3dd52d0a-a2a4-4c29-a639-54aa713cb43e",
+            "type": "dublincore/episode",
+            "mimetype": "text/xml",
+            "tags": "",
+            "url": "http://localhost:8080/static/mh_default_org/engage-player/0004/e1a96c3d-d931-4b6d-bb58-79b0b62b97b1/dublincore.xml"
+          }
+        },
+        "attachments": {
+          "attachment": [
+            {
+              "id": "62942358-9755-4830-ad27-a01586ace188",
+              "type": "presenter/player+preview",
+              "ref": "track:e5b4fd95-b382-4ba6-a768-2a78611c6fec",
+              "mimetype": "image/jpeg",
+              "tags": {
+                "tag": "engage-download"
+              },
+              "url": "http://localhost:8080/static/mh_default_org/engage-player/0004/e9e51273-bf4d-4ec9-a275-e23312505748/goat_1.000s-player.jpg",
+              "size": 49701.0
+            },
+            {
+              "id": "f76e6159-243e-4eb2-96aa-0a1acd1a670d",
+              "type": "security/xacml+episode",
+              "mimetype": "text/xml",
+              "tags": "",
+              "url": "http://localhost:8080/static/mh_default_org/engage-player/0004/8be0eef6-af93-442e-8a19-dd2afc10094e/episode-security.xml"
+            },
+            {
+              "id": "d9619506-8eeb-447a-9291-f327e179b6de",
+              "type": "presenter/search+preview",
+              "ref": "track:e5b4fd95-b382-4ba6-a768-2a78611c6fec",
+              "mimetype": "image/jpeg",
+              "tags": {
+                "tag": "engage-download"
+              },
+              "url": "http://localhost:8080/static/mh_default_org/engage-player/0004/9fe7a98c-558d-4a42-8238-2b7a181130f3/goat_1.000s-search.jpg",
+              "size": 4137.0
+            },
+            {
+              "id": "security-policy-series",
+              "type": "security/xacml+series",
+              "mimetype": "text/xml",
+              "tags": "",
+              "url": "http://localhost:8080/static/mh_default_org/engage-player/0004/security-policy-series/xacml.xml"
+            }
+          ]
+        },
+        "publications": ""
+      },
+      "org": "mh_default_org",
+      "modified": "2024-05-07T17:34:11.329Z",
+      "acl": [
+        {
+          "action": "read",
+          "allow": true,
+          "role": "ROLE_USER"
+        },
+        {
+          "action": "dance",
+          "allow": true,
+          "role": "ROLE_USER"
+        }
+      ],
+      "type": "Episode",
+      "dc": {
+        "extent": [
+          "PT4.160S"
+        ],
+        "identifier": [
+          "0004"
+        ],
+        "creator": [
+          "nonfreemen"
+        ],
+        "created": [
+          "2024-05-07T16:24Z"
+        ],
+        "isPartOf": [
+          "e12d5290-0825-4868-a8e6-1d75d4af9d41"
+        ],
+        "title": [
+          "I 🖤 Opencast (0004)"
+        ],
+        "temporal": [
+          "start=2024-05-07T16:24:00Z; end=2024-05-07T16:24:04Z; scheme=W3C-DTF;"
+        ]
+      }
+    },
+    {
+      "mediapackage": {
+        "duration": 4160.0,
+        "id": "0005",
+        "start": "2024-05-07T16:25:00Z",
+        "title": "I 🖤 Opencast (0005)",
+        "series": "e12d5290-0825-4868-a8e6-1d75d4af9d41",
+        "seriestitle": "I 🖤 Opencast",
+        "creators": {
+          "creator": "gritstone"
+        },
+        "media": {
+          "track": {
+            "id": "1099fc30-a7fe-4150-af6f-180afefd2d6e",
+            "type": "presenter/preview",
+            "ref": "track:51265981-305c-4786-be3a-e0a015e1529e",
+            "mimetype": "video/mp4",
+            "tags": {
+              "tag": [
+                "atom",
+                "default",
+                "engage-download",
+                "engage-streaming",
+                "rss"
+              ]
+            },
+            "url": "http://localhost:8080/static/mh_default_org/engage-player/0005/9fa106fa-267a-41ee-b882-cc4ee88fd499/goat.mp4",
+            "size": 4955801.0,
+            "checksum": {
+              "type": "md5",
+              "$": "02780f257e9397883517ebed78a2df98"
+            },
+            "duration": 4160.0,
+            "audio": {
+              "id": "audio-1",
+              "device": "",
+              "encoder": {
+                "type": "AAC (Advanced Audio Coding)"
+              },
+              "framecount": 196.0,
+              "channels": 2.0,
+              "samplingrate": 48000.0,
+              "bitrate": 126382.0
+            },
+            "video": {
+              "id": "video-1",
+              "device": "",
+              "encoder": {
+                "type": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10"
+              },
+              "framecount": 208.0,
+              "bitrate": 9390780.0,
+              "framerate": 50.0,
+              "resolution": "1920x1080"
+            },
+            "live": false,
+            "master": false
+          }
+        },
+        "metadata": {
+          "catalog": {
+            "id": "0ea8b45f-d7ec-461b-90bf-332af2f41a14",
+            "type": "dublincore/episode",
+            "mimetype": "text/xml",
+            "tags": "",
+            "url": "http://localhost:8080/static/mh_default_org/engage-player/0005/19b99bd1-dee2-4627-be23-451f09b4ddaf/dublincore.xml"
+          }
+        },
+        "attachments": {
+          "attachment": [
+            {
+              "id": "5f411e7d-0205-4267-b4a9-c0c4c8f8827a",
+              "type": "security/xacml+episode",
+              "mimetype": "text/xml",
+              "tags": "",
+              "url": "http://localhost:8080/static/mh_default_org/engage-player/0005/0a625257-d19e-4a07-a63d-df7d291c5f4b/episode-security.xml"
+            },
+            {
+              "id": "4222dc4f-a2c9-42a9-b407-663fc80b0b69",
+              "type": "presenter/player+preview",
+              "ref": "track:51265981-305c-4786-be3a-e0a015e1529e",
+              "mimetype": "image/jpeg",
+              "tags": {
+                "tag": "engage-download"
+              },
+              "url": "http://localhost:8080/static/mh_default_org/engage-player/0005/d2263fd2-37b9-42e0-b58b-1ab56342f250/goat_1.000s-player.jpg",
+              "size": 49701.0
+            },
+            {
+              "id": "2cead464-0c30-4d72-9a45-c898ef3e373b",
+              "type": "presenter/search+preview",
+              "ref": "track:51265981-305c-4786-be3a-e0a015e1529e",
+              "mimetype": "image/jpeg",
+              "tags": {
+                "tag": "engage-download"
+              },
+              "url": "http://localhost:8080/static/mh_default_org/engage-player/0005/e26b4d55-586d-4609-b33d-602fa03ba0e8/goat_1.000s-search.jpg",
+              "size": 4137.0
+            },
+            {
+              "id": "security-policy-series",
+              "type": "security/xacml+series",
+              "mimetype": "text/xml",
+              "tags": "",
+              "url": "http://localhost:8080/static/mh_default_org/engage-player/0005/security-policy-series/xacml.xml"
+            }
+          ]
+        },
+        "publications": ""
+      },
+      "org": "mh_default_org",
+      "modified": "2024-05-07T17:34:11.375Z",
+      "acl": [
+        {
+          "action": "read",
+          "allow": true,
+          "role": "ROLE_USER"
+        },
+        {
+          "action": "dance",
+          "allow": true,
+          "role": "ROLE_USER"
+        }
+      ],
+      "type": "Episode",
+      "dc": {
+        "extent": [
+          "PT4.160S"
+        ],
+        "identifier": [
+          "0005"
+        ],
+        "creator": [
+          "gritstone"
+        ],
+        "created": [
+          "2024-05-07T16:25Z"
+        ],
+        "isPartOf": [
+          "e12d5290-0825-4868-a8e6-1d75d4af9d41"
+        ],
+        "title": [
+          "I 🖤 Opencast (0005)"
+        ],
+        "temporal": [
+          "start=2024-05-07T16:25:00Z; end=2024-05-07T16:25:04Z; scheme=W3C-DTF;"
+        ]
+      }
+    }
+  ],
+  "total": 106,
+  "offset": 0,
+  "limit": 5
+}
